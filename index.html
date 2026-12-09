@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Versión de prueba: quitar esta línea al publicar en el dominio final -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Los Pollos de Mario · Pollo a la brasa ayacuchano en Miraflores</title>
+  <meta name="description" content="Pollo a la brasa con receta de Huamanga: 29 hierbas andinas, papas nativas orgánicas y salsas de la casa. Calle Alfonso Ugarte 220, Miraflores. Pide directo por WhatsApp.">
+  <meta name="theme-color" content="#140D09">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Los Pollos de Mario · Brasas y leñas">
+  <meta property="og:description" content="Pollo a la brasa ayacuchano en Miraflores. Pide directo por WhatsApp: +51 921 809 050.">
+  <link rel="icon" type="image/webp" href="assets/img/icon-64.webp">
+  <link rel="apple-touch-icon" href="assets/img/icon-192.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Manrope:wght@400..800&amp;display=swap">
+  <link rel="preload" as="image" href="assets/img/plato-brasa-nativas.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=20261209">
+
+  <script>document.documentElement.classList.add("js");</script>
+  <script defer src="lib/gsap.min.js?v=20261209"></script>
+  <script defer src="lib/ScrollTrigger.min.js?v=20261209"></script>
+  <script defer src="lib/manifest.js?v=20261209"></script>
+  <script defer src="main.js?v=20261209"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Los Pollos de Mario",
+    "slogan": "Brasas y leñas",
+    "servesCuisine": ["Pollo a la brasa", "Comida peruana", "Comida ayacuchana"],
+    "priceRange": "S/ 20–40",
+    "telephone": "+51921809050",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle Alfonso Ugarte 220, Urb. Cercado de Miraflores",
+      "addressLocality": "Miraflores",
+      "addressRegion": "Lima",
+      "postalCode": "15074",
+      "addressCountry": "PE"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "12:00",
+      "closes": "22:00"
+    }],
+    "acceptsReservations": false,
+    "paymentAccepted": "Tarjeta de crédito, tarjeta de débito, pagos sin contacto (NFC)",
+    "sameAs": ["https://www.instagram.com/lospollosdemario/", "https://www.facebook.com/lospollosdemario"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Iconos (sprite) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.2 15.3l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8z"/><path fill="currentColor" d="M8.6 7.2c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.9c-.2-.5-.4-.5-.6-.5h-.5z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s7-6.1 7-11.8a7 7 0 1 0-14 0c0 5.7 7 11.8 7 11.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.8" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3h2.6l1.5 4.2-2 1.4a12 12 0 0 0 6.7 6.7l1.4-2 4.2 1.5v2.6A2.6 2.6 0 0 1 18.4 20 15.4 15.4 0 0 1 4 5.6 2.6 2.6 0 0 1 6.6 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-carta" viewBox="0 0 24 24"><path d="M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10M17 21V3c-2.2 1.2-3.5 3.6-3.5 7v3H17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21z"/></symbol>
+    <symbol id="i-chakana" viewBox="0 0 9 9"><path fill="currentColor" fill-rule="evenodd" d="M3 0h3v2h1v1h2v3H7v1H6v2H3V7H2V6H0V3h2V2h1zM4.5 3.5a1 1 0 1 0 0 2a1 1 0 0 0 0-2z"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path fill="currentColor" d="M12.6 2c.6 3.3-1.9 5-1.9 7.6 0 1.5 1 2.6 2.3 2.6 1.7 0 2.5-1.5 2.1-3.3 2.7 2 4.4 4.9 4.4 7.6A7.6 7.6 0 0 1 4.4 16.6C4.4 11 10 8.4 12.6 2z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" data-nav>
+    <div class="nav-inner">
+      <a class="brand" href="#inicio" aria-label="Los Pollos de Mario, ir al inicio">
+        <img src="assets/img/icon-192.webp" alt="" width="40" height="40">
+        <span class="brand-text"><strong>Los Pollos de Mario</strong><small>Brasas y leñas</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Secciones">
+        <a href="#combos">Combos</a>
+        <a href="#carta">Carta</a>
+        <a href="#historia">Historia</a>
+        <a href="#visitanos">Visítanos</a>
+      </nav>
+      <a class="status" href="#visitanos" data-status aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="status-short" data-status-short>Mar–Dom</span>
+        <span class="status-long" data-status-long>Mar–Dom · 12 m. – 10 p. m.</span>
+      </a>
+      <a class="btn btn-wa btn-sm nav-cta" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener" data-order-btn>
+        <svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-order-label>Pedir</span><b class="order-badge" data-order-count hidden>0</b>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <canvas class="embers" data-embers aria-hidden="true"></canvas>
+      <div class="hero-grid container">
+        <figure class="hero-figure">
+          <div class="arch-wrap">
+            <span class="arch-ring" aria-hidden="true"></span>
+            <div class="arch">
+              <div class="arch-media">
+                <img src="assets/img/plato-brasa-nativas.webp" alt="Pollo a la brasa dorado con papas nativas moradas y amarillas, ensalada y las salsas de la casa" width="765" height="1020" fetchpriority="high" loading="eager" decoding="async">
+              </div>
+            </div>
+            <div class="seal" aria-hidden="true">
+              <svg class="seal-ring" viewBox="0 0 120 120">
+                <defs><path id="seal-path" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+                <text><textPath href="#seal-path" textLength="280" lengthAdjust="spacing">BRASAS Y LEÑAS · HUAMANGA · 1997 ·</textPath></text>
+              </svg>
+              <svg class="seal-flame"><use href="#i-flame"/></svg>
+            </div>
+          </div>
+          <figcaption class="hero-tag">
+            <span>De la brasa a tu mesa</span>
+            Pollo a la brasa con papas nativas
+          </figcaption>
+        </figure>
+
+        <div class="hero-copy">
+          <p class="kicker"><svg class="i" aria-hidden="true"><use href="#i-chakana"/></svg>Receta de Huamanga desde 1997</p>
+          <h1 class="hero-title" id="hero-title">Brasa, leña y <em>29 hierbas</em> de los Andes.</h1>
+          <p class="hero-sub">Pollo a la brasa con aderezo ayacuchano, papas nativas orgánicas y las salsas de Mario, en pleno Miraflores. Pídelo directo por WhatsApp: sin apps y sin comisiones.</p>
+          <div class="hero-actions">
+            <a class="btn btn-wa btn-lg" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">
+              <svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#carta">Ver la carta</a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong><span data-count-to="4.6" data-decimals="1">4.6</span> ★</strong><span>en Google Maps</span></li>
+            <li><strong>S/ 20–40</strong><span>por persona</span></li>
+            <li><strong>Delivery</strong><span>o recojo en tienda</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INFO RÁPIDA ============ -->
+    <section class="ribbon" aria-label="Dirección, horario y teléfono">
+      <div class="container ribbon-grid">
+        <a class="ribbon-item" href="https://www.google.com/maps/dir/?api=1&amp;destination=Los+Pollos+de+Mario%2C+Calle+Alfonso+Ugarte+220%2C+Miraflores+15074%2C+Lima" target="_blank" rel="noopener">
+          <svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>
+          <span><small>Dónde estamos</small><strong>Calle Alfonso Ugarte 220, Miraflores</strong><em>Abrir ruta en Google Maps <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></em></span>
+        </a>
+        <a class="ribbon-item" href="#visitanos">
+          <svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>
+          <span><small>Horario</small><strong>Martes a domingo, 12 m. – 10 p. m.</strong><em data-today>Lunes cerrado</em></span>
+        </a>
+        <a class="ribbon-item" href="tel:+51921809050">
+          <svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>
+          <span><small>Pedidos y consultas</small><strong>+51 921 809 050</strong><em>Llamada o WhatsApp</em></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ MARQUESINA ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Pollo a la brasa</span><svg><use href="#i-chakana"/></svg>
+          <span>Papas nativas orgánicas</span><svg><use href="#i-chakana"/></svg>
+          <span>Pan chapla ayacuchano</span><svg><use href="#i-chakana"/></svg>
+          <span>Salsa verde de Mario</span><svg><use href="#i-chakana"/></svg>
+          <span>Chicharrón de pollo</span><svg><use href="#i-chakana"/></svg>
+          <span>Queso cachipa</span><svg><use href="#i-chakana"/></svg>
+          <span>Ají de la casa</span><svg><use href="#i-chakana"/></svg>
+        </div>
+        <div class="marquee-group">
+          <span>Pollo a la brasa</span><svg><use href="#i-chakana"/></svg>
+          <span>Papas nativas orgánicas</span><svg><use href="#i-chakana"/></svg>
+          <span>Pan chapla ayacuchano</span><svg><use href="#i-chakana"/></svg>
+          <span>Salsa verde de Mario</span><svg><use href="#i-chakana"/></svg>
+          <span>Chicharrón de pollo</span><svg><use href="#i-chakana"/></svg>
+          <span>Queso cachipa</span><svg><use href="#i-chakana"/></svg>
+          <span>Ají de la casa</span><svg><use href="#i-chakana"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ PEDIDO DIRECTO ============ -->
+    <section class="section directo" id="directo" aria-labelledby="directo-title">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="kicker"><svg class="i" aria-hidden="true"><use href="#i-chakana"/></svg>Pedido directo</p>
+          <h2 class="h2" id="directo-title">Pide a la casa, <em>no a la app.</em></h2>
+          <p class="lead">Escríbenos por WhatsApp y tu pedido llega directo a la cocina de Mario. Sin intermediarios, sin comisiones de plataforma y sin crear cuentas.</p>
+        </header>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-n">01</span>
+            <h3>Elige</h3>
+            <p>Toca un combo o arma tu pedido desde la carta con el botón <b>+</b>.</p>
+          </li>
+          <li class="step reveal" style="--d:.08s">
+            <span class="step-n">02</span>
+            <h3>Envía</h3>
+            <p>WhatsApp se abre con tu pedido ya escrito. Solo dale a enviar.</p>
+          </li>
+          <li class="step reveal" style="--d:.16s">
+            <span class="step-n">03</span>
+            <h3>Recibe o recoge</h3>
+            <p>Delivery propio, recojo en tienda o servicio al auto. Lo coordinamos contigo.</p>
+          </li>
+        </ol>
+        <ul class="perks reveal">
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Sin comisiones de apps</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Sin cuentas ni contraseñas</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Entrega sin contacto</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Tarjeta o NFC en el local</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="fret" aria-hidden="true"></div>
+
+    <!-- ============ COMBOS ESTRELLA ============ -->
+    <section class="section combos-sec" id="combos" aria-labelledby="combos-title">
+      <div class="container">
+        <header class="sec-head sec-head--row reveal">
+          <div>
+            <p class="kicker"><svg class="i" aria-hidden="true"><use href="#i-chakana"/></svg>Combos estrella</p>
+            <h2 class="h2" id="combos-title">Los que más <em>salen del horno.</em></h2>
+          </div>
+          <p class="lead">Un toque en <b>Pedir ahora</b> y el combo llega escrito a nuestro WhatsApp. Precios referenciales en soles.</p>
+        </header>
+        <div class="combos">
+          <!-- COMBOS:START -->
+          <article class="combo reveal" style="--d:0.00s" data-tilt data-item data-id="combo-nativas-mario" data-name="Combo Brasa Nativas Mario" data-price="128.20">
+            <div class="combo-media">
+              <img src="assets/img/papas-nativas.webp" alt="Canasta de papas nativas fritas, moradas y amarillas, sobre papel con el logo de la casa" width="512" height="512" loading="lazy" decoding="async">
+              <span class="combo-badge">La firma de la casa</span>
+            </div>
+            <div class="combo-body">
+              <ul class="combo-chips"><li>1 pollo entero</li><li>Papas nativas</li></ul>
+              <h3 class="combo-name">Combo Brasa Nativas Mario</h3>
+              <ul class="combo-includes">
+                <li>1 pollo a la brasa de Mario</li>
+                <li>Papas nativas orgánicas</li>
+                <li>Ensalada grande</li>
+                <li>Salsas de Mario</li>
+                <li>Gaseosa de 1.5 L</li>
+              </ul>
+              <p class="combo-price"><span class="combo-cur">S/</span>128.20<small>ref.</small></p>
+              <div class="combo-actions">
+                <a class="btn btn-wa" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Combo%20Brasa%20Nativas%20Mario%20(S%2F%20128.20).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span>Pedir ahora</span></a>
+                <button class="btn btn-ghost js-only" type="button" data-add aria-label="Agregar Combo Brasa Nativas Mario al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Agregar</span></button>
+              </div>
+            </div>
+            <span class="combo-halo" aria-hidden="true"></span>
+          </article>
+          <article class="combo reveal" style="--d:0.08s" data-tilt data-item data-id="combo-clasico-familiar-1" data-name="Combo Brasa Clásico Familiar 1" data-price="114.50">
+            <div class="combo-media">
+              <img src="assets/img/combo-familiar.webp" alt="Pollo a la brasa entero en fuente de barro, con papas fritas, ensalada y una Inca Kola" width="512" height="512" loading="lazy" decoding="async">
+              <span class="combo-badge">Para la mesa grande</span>
+            </div>
+            <div class="combo-body">
+              <ul class="combo-chips"><li>1 pollo entero</li><li>Papas clásicas</li></ul>
+              <h3 class="combo-name">Combo Brasa Clásico Familiar 1</h3>
+              <ul class="combo-includes">
+                <li>1 pollo a la brasa</li>
+                <li>Papas clásicas</li>
+                <li>Ensalada grande</li>
+                <li>Salsas de Mario</li>
+                <li>Gaseosa</li>
+              </ul>
+              <p class="combo-price"><span class="combo-cur">S/</span>114.50<small>ref.</small></p>
+              <div class="combo-actions">
+                <a class="btn btn-wa" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Combo%20Brasa%20Cl%C3%A1sico%20Familiar%201%20(S%2F%20114.50).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span>Pedir ahora</span></a>
+                <button class="btn btn-ghost js-only" type="button" data-add aria-label="Agregar Combo Brasa Clásico Familiar 1 al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Agregar</span></button>
+              </div>
+            </div>
+            <span class="combo-halo" aria-hidden="true"></span>
+          </article>
+          <article class="combo reveal" style="--d:0.16s" data-tilt data-item data-id="combo-duo-1" data-name="Combo Duo 1 Brasa Clásico" data-price="79.90">
+            <div class="combo-media">
+              <img src="assets/img/mesa-brasa-duo.webp" alt="Medio pollo a la brasa en fuente de barro junto a una canasta de papas fritas" width="512" height="512" loading="lazy" decoding="async">
+              <span class="combo-badge">Para dos</span>
+            </div>
+            <div class="combo-body">
+              <ul class="combo-chips"><li>1/2 pollo</li><li>2 gaseosas</li></ul>
+              <h3 class="combo-name">Combo Duo 1 Brasa Clásico</h3>
+              <ul class="combo-includes">
+                <li>1/2 pollo a la brasa</li>
+                <li>Papas clásicas medianas</li>
+                <li>Ensalada</li>
+                <li>Salsas de Mario</li>
+                <li>2 gaseosas de 500 ml</li>
+              </ul>
+              <p class="combo-price"><span class="combo-cur">S/</span>79.90<small>ref.</small></p>
+              <div class="combo-actions">
+                <a class="btn btn-wa" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Combo%20Duo%201%20Brasa%20Cl%C3%A1sico%20(S%2F%2079.90).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span>Pedir ahora</span></a>
+                <button class="btn btn-ghost js-only" type="button" data-add aria-label="Agregar Combo Duo 1 Brasa Clásico al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Agregar</span></button>
+              </div>
+            </div>
+            <span class="combo-halo" aria-hidden="true"></span>
+          </article>
+          <!-- COMBOS:END -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CARTA ============ -->
+    <section class="section carta" id="carta" aria-labelledby="carta-title">
+      <div class="container">
+        <header class="carta-head">
+          <div class="reveal">
+            <p class="kicker"><svg class="i" aria-hidden="true"><use href="#i-chakana"/></svg>La carta</p>
+            <h2 class="h2" id="carta-title">Todo lo que sale <em>de la brasa.</em></h2>
+            <p class="lead">Toca <b>+</b> para sumar al pedido y envíalo por WhatsApp cuando termines. Los precios son referenciales y se confirman al coordinar.</p>
+          </div>
+          <figure class="carta-figure reveal" style="--d:.1s">
+            <img src="assets/img/ensalada-especial.webp" alt="Ensalada especial de Mario con tomate, zanahoria, vainita, brócoli, pepino y rabanito" width="512" height="512" loading="lazy" decoding="async">
+            <figcaption>Ensalada especial de Mario</figcaption>
+          </figure>
+        </header>
+
+        <nav class="chips" aria-label="Categorías de la carta" data-chips>
+          <!-- CHIPS:START -->
+          <a class="chip is-active" href="#cat-brasas-nativas" data-chip="brasas-nativas">Brasas nativas</a>
+          <a class="chip" href="#cat-brasas-clasicas" data-chip="brasas-clasicas">Brasas clásicas</a>
+          <a class="chip" href="#cat-combos" data-chip="combos">Combos</a>
+          <a class="chip" href="#cat-chicharron-chapla-chaufa" data-chip="chicharron-chapla-chaufa">Chicharrón y chaufa</a>
+          <a class="chip" href="#cat-salsas-extras" data-chip="salsas-extras">Salsas y extras</a>
+          <!-- CHIPS:END -->
+        </nav>
+
+        <div class="menu">
+          <!-- CARTA:START -->
+          <section class="cat" id="cat-brasas-nativas" aria-labelledby="h-brasas-nativas" data-cat="brasas-nativas">
+            <header class="cat-head">
+              <h3 id="h-brasas-nativas">Brasas con papas nativas</h3>
+              <p>Papas nativas orgánicas, fritas al momento.</p>
+            </header>
+            <div class="dishes">
+              <article class="dish" data-item data-id="brasa-nativas-familiar" data-name="Brasa Nativas Familiar" data-price="119.90">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Brasa Nativas Familiar</h4><span class="dish-price">S/ 119.90</span></div>
+                  <p class="dish-desc">1 pollo a la brasa de Mario, papas nativas orgánicas, ensalada grande y salsas de Mario.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Brasa%20Nativas%20Familiar%20(S%2F%20119.90).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Brasa Nativas Familiar al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="duo-brasa-nativa" data-name="Duo Brasa Nativa" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Duo Brasa Nativa</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">1/2 pollo a la brasa, papas fritas nativas orgánicas, ensalada regular y salsas de Mario.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Duo%20Brasa%20Nativa.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Duo Brasa Nativa al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+            </div>
+          </section>
+          <section class="cat" id="cat-brasas-clasicas" aria-labelledby="h-brasas-clasicas" data-cat="brasas-clasicas">
+            <header class="cat-head">
+              <h3 id="h-brasas-clasicas">Brasas clásicas</h3>
+              <p>Con papas fritas clásicas.</p>
+            </header>
+            <div class="dishes">
+              <article class="dish" data-item data-id="brasa-clasica-personal-1" data-name="Brasa Clásica Personal 1" data-price="36.75">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Brasa Clásica Personal 1</h4><span class="dish-price">S/ 36.75</span></div>
+                  <p class="dish-desc">1/4 de pollo a la brasa, papas fritas clásicas, ensalada personal y salsas de Mario.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Brasa%20Cl%C3%A1sica%20Personal%201%20(S%2F%2036.75).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Brasa Clásica Personal 1 al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="brasa-clasica-personal-2" data-name="Brasa Clásica Personal 2" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Brasa Clásica Personal 2</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">1/4 de pollo a la brasa con papas fritas clásicas o ensalada personal, y salsas de Mario.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Brasa%20Cl%C3%A1sica%20Personal%202.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Brasa Clásica Personal 2 al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="duo-2-brasa-clasica" data-name="Duo 2 Brasa Clásica" data-price="62.10">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Duo 2 Brasa Clásica</h4><span class="dish-price">S/ 62.10</span></div>
+                  <p class="dish-desc">1/2 pollo a la brasa, papas clásicas, ensalada regular y salsas de Mario.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Duo%202%20Brasa%20Cl%C3%A1sica%20(S%2F%2062.10).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Duo 2 Brasa Clásica al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="duo-3-brasa-clasica" data-name="Duo 3 Brasa Clásica" data-price="58.60">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Duo 3 Brasa Clásica</h4><span class="dish-price">S/ 58.60</span></div>
+                  <p class="dish-desc">1/2 pollo a la brasa con papas clásicas o ensalada regular, y salsas de Mario.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Duo%203%20Brasa%20Cl%C3%A1sica%20(S%2F%2058.60).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Duo 3 Brasa Clásica al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="brasa-clasica-familiar-2" data-name="Brasa Clásica Familiar 2" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Brasa Clásica Familiar 2</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">1 pollo a la brasa, papas clásicas, ensalada grande y salsas de Mario.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Brasa%20Cl%C3%A1sica%20Familiar%202.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Brasa Clásica Familiar 2 al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+            </div>
+          </section>
+          <section class="cat" id="cat-combos" aria-labelledby="h-combos" data-cat="combos">
+            <header class="cat-head">
+              <h3 id="h-combos">Combos familiares y dúos</h3>
+              <p>Todos incluyen gaseosa.</p>
+            </header>
+            <div class="dishes">
+              <article class="dish" data-item data-id="combo-duo-1" data-name="Combo Duo 1 Brasa Clásico" data-price="79.90">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Combo Duo 1 Brasa Clásico</h4><span class="dish-price">S/ 79.90</span></div>
+                  <p class="dish-desc">1/2 pollo a la brasa, papas clásicas medianas, ensalada, salsas de Mario y 2 gaseosas de 500 ml.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Combo%20Duo%201%20Brasa%20Cl%C3%A1sico%20(S%2F%2079.90).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Combo Duo 1 Brasa Clásico al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="combo-clasico-familiar-1" data-name="Combo Brasa Clásico Familiar 1" data-price="114.50">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Combo Brasa Clásico Familiar 1</h4><span class="dish-price">S/ 114.50</span></div>
+                  <p class="dish-desc">1 pollo a la brasa, papas clásicas, ensalada grande, salsas de Mario y gaseosa.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Combo%20Brasa%20Cl%C3%A1sico%20Familiar%201%20(S%2F%20114.50).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Combo Brasa Clásico Familiar 1 al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="combo-nativas-mario" data-name="Combo Brasa Nativas Mario" data-price="128.20">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Combo Brasa Nativas Mario</h4><span class="dish-price">S/ 128.20</span></div>
+                  <p class="dish-desc">1 pollo a la brasa, papas nativas orgánicas, ensalada grande, salsas de Mario y gaseosa de 1.5 L.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Combo%20Brasa%20Nativas%20Mario%20(S%2F%20128.20).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Combo Brasa Nativas Mario al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="combo-clasico-mostrito" data-name="Combo Brasa Clásico Mostrito" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Combo Brasa Clásico Mostrito</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">1 pollo a la brasa, papas clásicas, ensalada, gaseosa de 1.5 L, salsas de Mario y 1 porción de chaufa clásico.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Combo%20Brasa%20Cl%C3%A1sico%20Mostrito.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Combo Brasa Clásico Mostrito al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="extra-combo-clasico-familiar" data-name="Extra Combo Clásico Familiar" data-price="149.46">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Extra Combo Clásico Familiar</h4><span class="dish-price">S/ 149.46</span></div>
+                  <p class="dish-desc">1 pollo a la brasa más 1/4 de pollo adicional, papas clásicas, ensalada grande, salsas de Mario y gaseosa.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Extra%20Combo%20Cl%C3%A1sico%20Familiar%20(S%2F%20149.46).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Extra Combo Clásico Familiar al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="super-combo-clasico-familiar" data-name="Súper Combo Clásico Familiar" data-price="172.67">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Súper Combo Clásico Familiar</h4><span class="dish-price">S/ 172.67</span></div>
+                  <p class="dish-desc">1 pollo a la brasa más 1/2 pollo adicional, papas clásicas grande y regular, ensalada grande, salsas de Mario y gaseosa.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20S%C3%BAper%20Combo%20Cl%C3%A1sico%20Familiar%20(S%2F%20172.67).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Súper Combo Clásico Familiar al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+            </div>
+          </section>
+          <section class="cat" id="cat-chicharron-chapla-chaufa" aria-labelledby="h-chicharron-chapla-chaufa" data-cat="chicharron-chapla-chaufa">
+            <header class="cat-head">
+              <h3 id="h-chicharron-chapla-chaufa">Chicharrón, chapla y chaufa</h3>
+              <p>Para variar, sin dejar la brasa.</p>
+            </header>
+            <div class="dishes">
+              <article class="dish" data-item data-id="chicharron-clasico-regular" data-name="Chicharrón Clásico Regular" data-price="45.20">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Chicharrón Clásico Regular</h4><span class="dish-price">S/ 45.20</span></div>
+                  <p class="dish-desc">6 piezas de chicharrón de pollo, papas fritas, ensalada clásica regular y salsas de Mario.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Chicharr%C3%B3n%20Cl%C3%A1sico%20Regular%20(S%2F%2045.20).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Chicharrón Clásico Regular al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="chicharron-clasico-familiar" data-name="Chicharrón Clásico Familiar" data-price="70.88">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Chicharrón Clásico Familiar</h4><span class="dish-price">S/ 70.88</span></div>
+                  <p class="dish-desc">12 piezas de chicharrón de pollo, papas fritas, ensalada clásica grande y salsas de Mario.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Chicharr%C3%B3n%20Cl%C3%A1sico%20Familiar%20(S%2F%2070.88).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Chicharrón Clásico Familiar al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="chapla-sandwich" data-name="Chapla Sandwich" data-price="25.00">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Chapla Sandwich <span class="dish-tag">Ayacucho</span></h4><span class="dish-price">S/ 25.00</span></div>
+                  <p class="dish-desc">Pan chapla de Ayacucho relleno de pollo a la brasa, lechuga, tomate y hojuelas crujientes de papa nativa.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Chapla%20Sandwich%20(S%2F%2025.00).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Chapla Sandwich al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="chaufa-especial-mario" data-name="Chaufa Especial Mario" data-price="23.00">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Chaufa Especial Mario</h4><span class="dish-price">S/ 23.00</span></div>
+                  <p class="dish-desc">Arroz chaufa clásico con trozos de pollo a la brasa de Mario.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Chaufa%20Especial%20Mario%20(S%2F%2023.00).%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Chaufa Especial Mario al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="chaufa-clasico" data-name="Chaufa Clásico" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Chaufa Clásico</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">Porción individual de arroz chaufa tradicional.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Chaufa%20Cl%C3%A1sico.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Chaufa Clásico al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+            </div>
+          </section>
+          <section class="cat" id="cat-salsas-extras" aria-labelledby="h-salsas-extras" data-cat="salsas-extras">
+            <header class="cat-head">
+              <h3 id="h-salsas-extras">Salsas, guarniciones y bebidas</h3>
+              <p>Salsas de la casa en envase de 4 oz.</p>
+            </header>
+            <div class="lids">
+              <article class="lid lid--verde" data-item data-id="salsa-verde-mario" data-name="Salsa Verde de Mario (4 oz)" data-price="">
+                <span class="lid-disc" aria-hidden="true"><small>Mario</small><span>Salsa<br>verde</span></span>
+                <h4 class="lid-name">Salsa Verde de Mario</h4>
+                <p class="lid-desc">Hierbas finas del alto andino · 4 oz</p>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Salsa%20Verde%20de%20Mario.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Salsa Verde de Mario al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="lid lid--aji" data-item data-id="aji-mario" data-name="Ají de Mario (4 oz)" data-price="">
+                <span class="lid-disc" aria-hidden="true"><small>Mario</small><span>Ají</span></span>
+                <h4 class="lid-name">Ají de Mario</h4>
+                <p class="lid-desc">El picante de la casa · 4 oz</p>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Aj%C3%AD%20de%20Mario.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Ají de Mario al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="lid lid--alino" data-item data-id="alino-mario" data-name="Aliño de Mario (4 oz)" data-price="">
+                <span class="lid-disc" aria-hidden="true"><small>Mario</small><span>Aliño</span></span>
+                <h4 class="lid-name">Aliño de Mario</h4>
+                <p class="lid-desc">Para la ensalada · 4 oz</p>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Ali%C3%B1o%20de%20Mario.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Aliño de Mario al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+            </div>
+            <div class="dishes">
+              <article class="dish" data-item data-id="porcion-papas-nativas" data-name="Papas nativas orgánicas" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Papas nativas orgánicas</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">Porción personal, regular o grande.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Papas%20nativas%20org%C3%A1nicas.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Papas nativas orgánicas al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="porcion-papas-clasicas" data-name="Papas fritas clásicas" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Papas fritas clásicas</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">Porción personal, regular o grande.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Papas%20fritas%20cl%C3%A1sicas.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Papas fritas clásicas al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="ensalada-tradicional" data-name="Ensalada tradicional" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Ensalada tradicional</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">Lechuga americana, pepino, tomate y zanahoria. Personal, regular o grande.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Ensalada%20tradicional.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Ensalada tradicional al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="ensalada-especial-mario" data-name="Ensalada especial de Mario" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Ensalada especial de Mario</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">La tradicional, con brócoli, vainita y rabanito. Personal, regular o grande.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Ensalada%20especial%20de%20Mario.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Ensalada especial de Mario al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="inca-kola" data-name="Inca Kola" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Inca Kola</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">500 ml o 1.5 L.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Inca%20Kola.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Inca Kola al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="coca-cola" data-name="Coca-Cola" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Coca-Cola</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">Clásica o sin azúcar. 500 ml o 1.5 L.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Coca-Cola.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Coca-Cola al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+              <article class="dish" data-item data-id="agua-san-mateo" data-name="Agua San Mateo" data-price="">
+                <div class="dish-text">
+                  <div class="dish-top"><h4 class="dish-name">Agua San Mateo</h4><span class="dish-price is-ask">Consultar</span></div>
+                  <p class="dish-desc">600 ml.</p>
+                </div>
+                <a class="dish-add" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20pedir%3A%201%20%C3%97%20Agua%20San%20Mateo.%20%C2%BFMe%20ayudan%20a%20coordinar%20el%20delivery%20o%20el%20recojo%3F" target="_blank" rel="noopener" data-add aria-label="Agregar Agua San Mateo al pedido"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></a>
+              </article>
+            </div>
+          </section>
+          <!-- CARTA:END -->
+        </div>
+        <p class="menu-note">Precios referenciales en soles (S/), sujetos a cambio. Los productos marcados «Consultar» se cotizan por WhatsApp.</p>
+      </div>
+    </section>
+
+    <div class="fret" aria-hidden="true"></div>
+
+    <!-- ============ HISTORIA ============ -->
+    <section class="section historia" id="historia" aria-labelledby="historia-title">
+      <div class="container historia-grid">
+        <div class="historia-copy reveal">
+          <p class="kicker"><svg class="i" aria-hidden="true"><use href="#i-chakana"/></svg>Desde Huamanga, 1997</p>
+          <h2 class="h2" id="historia-title">Hay sabores que <em>tienen memoria.</em></h2>
+          <p class="lead">La primera brasa se encendió en Ayacucho, en 1997, de la mano de Mario Chahud. La receta que nació allí es la que hoy llega a Miraflores.</p>
+          <p>Tras relanzar la marca con una identidad renovada, la casa bajó a Lima como embajadora de la Marca Ayacucho, con locales en Surquillo y Miraflores.</p>
+        </div>
+        <figure class="historia-figure reveal" style="--d:.1s">
+          <img src="assets/img/bolsa-memoria.webp" alt="Bolsa de papel kraft de Los Pollos de Mario frente a la parrilla con brasas encendidas" width="425" height="425" loading="lazy" decoding="async">
+        </figure>
+      </div>
+
+      <div class="container">
+        <div class="timeline">
+          <span class="timeline-line" data-line aria-hidden="true"></span>
+          <ol class="timeline-list">
+          <li class="reveal">
+            <span class="tl-year">1997</span>
+            <h3>Huamanga</h3>
+            <p>Mario Chahud abre la pollería en Ayacucho.</p>
+          </li>
+          <li class="reveal" style="--d:.08s">
+            <span class="tl-year">Nueva etapa</span>
+            <h3>Brasas y leñas</h3>
+            <p>La marca se relanza con una identidad renovada y la receta de siempre.</p>
+          </li>
+          <li class="reveal" style="--d:.16s">
+            <span class="tl-year">Hoy</span>
+            <h3>Lima</h3>
+            <p>Embajadores de la Marca Ayacucho, en Surquillo y Miraflores.</p>
+          </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="container receta">
+        <p class="receta-num" aria-hidden="true"><span data-count-to="29">29</span></p>
+        <div class="receta-copy reveal">
+          <h3>ingredientes e hierbas del alto andino en el aderezo.</h3>
+          <p>La receta es secreta. Lo que sí contamos es lo que viaja desde la sierra hasta la mesa:</p>
+          <ul class="ingr">
+            <li>Papas nativas orgánicas</li>
+            <li>Pan chapla ayacuchano</li>
+            <li>Queso cachipa</li>
+            <li>Hierbas altoandinas</li>
+          </ul>
+        </div>
+        <figure class="receta-banner reveal" style="--d:.1s">
+          <img src="assets/img/receta-secreta.webp" alt="Pollo a la brasa con papas y ensalada junto al sello «La receta secreta: 29 ingredientes del alto andino»" width="524" height="194" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ RESEÑAS ============ -->
+    <section class="section resenas" id="resenas" aria-labelledby="resenas-title">
+      <div class="container resenas-grid">
+        <div class="rating reveal">
+          <p class="kicker">Google Maps</p>
+          <p class="rating-num"><span data-count-to="4.6" data-decimals="1">4.6</span><small>/ 5</small></p>
+          <span class="stars" role="img" aria-label="4.6 de 5 estrellas"><span class="stars-fill" style="width:92%">★★★★★</span>★★★★★</span>
+          <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Los+Pollos+de+Mario%2C+Calle+Alfonso+Ugarte+220%2C+Miraflores" target="_blank" rel="noopener">Leer las reseñas <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="resenas-copy">
+          <h2 class="h2 reveal" id="resenas-title">Lo que más <em>se repite</em> en las reseñas.</h2>
+          <ul class="highlights">
+            <li class="reveal"><h3>El pollo</h3><p>La calidad y el sabor del pollo a la brasa es lo primero que destacan quienes nos visitan.</p></li>
+            <li class="reveal" style="--d:.08s"><h3>Las papas nativas</h3><p>El sabor de las papas nativas orgánicas es el otro gran favorito de la mesa.</p></li>
+            <li class="reveal" style="--d:.16s"><h3>El delivery</h3><p>Muchos comentarios resaltan lo rápido que llega el pedido a casa.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISÍTANOS ============ -->
+    <section class="section visita" id="visitanos" aria-labelledby="visita-title">
+      <div class="container visita-grid">
+        <figure class="visita-figure reveal">
+          <div class="arch-wrap arch-wrap--sm">
+            <span class="arch-ring" aria-hidden="true"></span>
+            <div class="arch arch--portrait">
+              <div class="arch-media">
+                <img src="assets/img/fachada.webp" alt="Fachada de Los Pollos de Mario de noche, con el letrero iluminado y el salón a la vista" width="341" height="425" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </figure>
+
+        <div class="visita-info">
+          <header class="reveal">
+            <p class="kicker"><svg class="i" aria-hidden="true"><use href="#i-chakana"/></svg>Visítanos</p>
+            <h2 class="h2" id="visita-title">Una casa pequeña, <em>en el corazón de Miraflores.</em></h2>
+            <p class="lead">Un salón acogedor y tranquilo para venir solo, en grupo o con los chicos. Si prefieres, te lo llevamos o lo recoges al paso.</p>
+          </header>
+
+          <dl class="facts reveal">
+            <div>
+              <dt>Dirección</dt>
+              <dd>Calle Alfonso Ugarte 220, Urb. Cercado de Miraflores, Miraflores 15074, Lima.</dd>
+            </div>
+            <div>
+              <dt>Horario</dt>
+              <dd>
+                <table class="hours">
+                  <caption class="sr-only">Horario de atención</caption>
+                  <tbody>
+                    <tr data-day="1"><th scope="row">Lunes</th><td>Cerrado</td></tr>
+                    <tr data-day="2"><th scope="row">Martes</th><td>12:00 m. – 10:00 p. m.</td></tr>
+                    <tr data-day="3"><th scope="row">Miércoles</th><td>12:00 m. – 10:00 p. m.</td></tr>
+                    <tr data-day="4"><th scope="row">Jueves</th><td>12:00 m. – 10:00 p. m.</td></tr>
+                    <tr data-day="5"><th scope="row">Viernes</th><td>12:00 m. – 10:00 p. m.</td></tr>
+                    <tr data-day="6"><th scope="row">Sábado</th><td>12:00 m. – 10:00 p. m.</td></tr>
+                    <tr data-day="0"><th scope="row">Domingo</th><td>12:00 m. – 10:00 p. m.</td></tr>
+                  </tbody>
+                </table>
+              </dd>
+            </div>
+            <div>
+              <dt>Mejor momento</dt>
+              <dd>Más tranquilo de martes a jueves por la tarde. Más lleno los viernes por la tarde, sábados de tarde a noche y domingos por la tarde.</dd>
+            </div>
+            <div>
+              <dt>Modalidades</dt>
+              <dd><ul class="tags"><li>Salón</li><li>Delivery propio</li><li>Recojo en tienda</li><li>Servicio al auto</li><li>Entrega sin contacto</li></ul></dd>
+            </div>
+            <div>
+              <dt>Pagos en el local</dt>
+              <dd><ul class="tags"><li>Tarjeta de crédito</li><li>Tarjeta de débito</li><li>Pagos sin contacto (NFC)</li></ul></dd>
+            </div>
+          </dl>
+
+          <div class="visita-actions reveal">
+            <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Los+Pollos+de+Mario%2C+Calle+Alfonso+Ugarte+220%2C+Miraflores+15074%2C+Lima" target="_blank" rel="noopener">
+              <svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar
+            </a>
+            <a class="btn btn-ghost" href="tel:+51921809050"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Llamar</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="map reveal">
+          <iframe title="Mapa: Los Pollos de Mario, Calle Alfonso Ugarte 220, Miraflores" src="https://maps.google.com/maps?q=Los%20Pollos%20de%20Mario%2C%20Calle%20Alfonso%20Ugarte%20220%2C%20Miraflores%2C%20Lima&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="section final" id="pedir" aria-labelledby="final-title">
+      <div class="container final-inner reveal">
+        <img class="final-logo" src="assets/img/logo-mark.webp" alt="Logotipo de Los Pollos de Mario: un pollo y una llama" width="425" height="425" loading="lazy" decoding="async">
+        <h2 class="h2 final-title" id="final-title">¿Pollo a la brasa <em>esta noche?</em></h2>
+        <p class="lead">Escríbenos al +51 921 809 050. Te respondemos por WhatsApp y coordinamos el delivery o el recojo.</p>
+        <div class="final-actions">
+          <a class="btn btn-wa btn-lg" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">
+            <svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp
+          </a>
+          <a class="btn btn-ghost btn-lg" href="tel:+51921809050"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Llamar al local</a>
+        </div>
+        <p class="final-social">
+          <a href="https://www.instagram.com/lospollosdemario/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-ig"/></svg>Instagram</a>
+          <a href="https://www.facebook.com/lospollosdemario" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-fb"/></svg>Facebook</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/img/icon-192.webp" alt="" width="48" height="48" loading="lazy">
+        <p><strong>Los Pollos de Mario</strong><br>Brasas y leñas · Huamanga, 1997</p>
+      </div>
+      <div>
+        <h3>Dirección</h3>
+        <p>Calle Alfonso Ugarte 220<br>Miraflores 15074, Lima</p>
+      </div>
+      <div>
+        <h3>Horario</h3>
+        <p>Martes a domingo<br>12:00 m. – 10:00 p. m.<br>Lunes cerrado</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p><a href="tel:+51921809050">+51 921 809 050</a><br>
+          <a href="https://www.instagram.com/lospollosdemario/" target="_blank" rel="noopener">Instagram</a> ·
+          <a href="https://www.facebook.com/lospollosdemario" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <p>© <span data-year>2026</span> Los Pollos de Mario. Precios referenciales sujetos a cambio.</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- ============ ACCIONES FIJAS ============ -->
+  <nav class="dock" aria-label="Acciones rápidas">
+    <a class="dock-item" href="#carta"><svg class="i" aria-hidden="true"><use href="#i-carta"/></svg><span>Carta</span></a>
+    <a class="dock-item" href="https://www.google.com/maps/dir/?api=1&amp;destination=Los+Pollos+de+Mario%2C+Calle+Alfonso+Ugarte+220%2C+Miraflores+15074%2C+Lima" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>Llegar</span></a>
+    <a class="dock-item" href="tel:+51921809050"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>Llamar</span></a>
+    <a class="dock-cta" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener" data-order-btn>
+      <svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-order-label>Pedir</span><b class="order-badge" data-order-count hidden>0</b>
+    </a>
+  </nav>
+
+  <a class="fab" href="https://wa.me/51921809050?text=Hola%2C%20Los%20Pollos%20de%20Mario.%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener" data-order-btn data-fab>
+    <svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-order-label>Pedir por WhatsApp</span><b class="order-badge" data-order-count hidden>0</b>
+  </a>
+
+  <!-- ============ TU PEDIDO ============ -->
+  <dialog class="sheet" data-sheet aria-labelledby="sheet-title">
+    <div class="sheet-inner">
+      <header class="sheet-head">
+        <h2 id="sheet-title">Tu pedido</h2>
+        <button class="sheet-close" type="button" data-sheet-close aria-label="Cerrar"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </header>
+      <ul class="sheet-list" data-sheet-list></ul>
+      <p class="sheet-empty" data-sheet-empty>Aún no agregas nada. Toca <b>+</b> en la carta.</p>
+      <fieldset class="mode">
+        <legend>¿Cómo lo quieres?</legend>
+        <label><input type="radio" name="modo" value="delivery" checked><span>Delivery</span></label>
+        <label><input type="radio" name="modo" value="recojo"><span>Recojo en tienda</span></label>
+      </fieldset>
+      <div class="sheet-total"><span>Total referencial</span><strong data-sheet-total>S/ 0.00</strong></div>
+      <p class="sheet-note" data-sheet-note>El local confirma precios y tiempo de entrega por WhatsApp.</p>
+      <a class="btn btn-wa btn-lg btn-block" href="https://wa.me/51921809050" target="_blank" rel="noopener" data-sheet-send>
+        <svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Enviar pedido por WhatsApp
+      </a>
+      <button class="sheet-clear" type="button" data-sheet-clear>Vaciar pedido</button>
+    </div>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>
