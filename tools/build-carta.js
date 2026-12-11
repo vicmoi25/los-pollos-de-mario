@@ -54,9 +54,9 @@ const combos = B.featured.map((f, i) => {
               <ul class="combo-includes">
 ${f.includes.map((x) => `                <li>${esc(x)}</li>`).join("\n")}
               </ul>
-              <p class="combo-price"><span class="combo-cur">S/</span>${it.price ? Number(it.price).toFixed(2) : "—"}<small>ref.</small></p>
+              <p class="combo-price"><span class="combo-cur">S/</span>${it.price ? Number(it.price).toFixed(2) : "—"}</p>
               <div class="combo-actions">
-                <a class="btn btn-wa" href="${esc(wa(itemMsg(it)))}" target="_blank" rel="noopener">${ICON("i-wa")}<span>Pedir ahora</span></a>
+                <a class="btn btn-wa" href="${esc(wa(itemMsg(it)))}" target="_blank" rel="noopener" data-add data-open aria-label="Pedir ${esc(it.name)}: elegir delivery o recojo">${ICON("i-wa")}<span>Pedir ahora</span></a>
                 <button class="btn btn-ghost js-only" type="button" data-add aria-label="Agregar ${esc(it.name)} al pedido">${ICON("i-plus")}${ICON("i-check")}<span>Agregar</span></button>
               </div>
             </div>
@@ -68,7 +68,7 @@ ${f.includes.map((x) => `                <li>${esc(x)}</li>`).join("\n")}
 function dish(it) {
   const price = it.price
     ? `<span class="dish-price">${money(it.price)}</span>`
-    : `<span class="dish-price is-ask">Consultar</span>`;
+    : `<span class="dish-price is-ask">Precio en el chat</span>`;
   const tag = it.tag ? ` <span class="dish-tag">${esc(it.tag)}</span>` : "";
   return `              <article class="dish" data-item data-id="${esc(it.id)}" data-name="${esc(it.name)}" data-price="${priceAttr(it)}">
                 <div class="dish-text">

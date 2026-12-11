@@ -330,6 +330,12 @@
     var toastEl = $("[data-toast]");
     var cart = load();
     var mode = "delivery";
+    var upsellBox = $("[data-upsell]");
+    var upsellList = $("[data-upsell-list]");
+    /* Lo que más suma al ticket sin pensarlo: salsas, papas, un chaufa o la chapla, y la gaseosa */
+    var UPSELL = ["salsa-verde-mario", "porcion-papas-nativas", "chaufa-especial-mario", "inca-kola", "aji-mario", "chapla-sandwich"];
+    var dirEl = sheet ? $('input[name="direccion"]', sheet) : null;
+    var nameEl = sheet ? $('input[name="nombre"]', sheet) : null;
     var toastTimer;
 
     function load() {
@@ -347,11 +353,30 @@
       var lines = cart.map(function (x) {
         return "• " + x.qty + " × " + x.name + (x.price ? " — " + money(x.price * x.qty) : " — precio por confirmar");
       });
-      var t = "Total referencial: " + money(total()) + (unpriced() ? " + productos por confirmar" : "");
+      var t = "Subtotal: " + money(total()) + (unpriced() ? " + productos por confirmar" : "");
+      var dir = dirEl && dirEl.value.trim();
+      var nom = nameEl && nameEl.value.trim();
       var m = mode === "recojo"
-        ? ["Modalidad: Recojo en tienda (Calle Alfonso Ugarte 220, Miraflores)", "¿En cuánto tiempo estaría listo para recoger?"]
-        : ["Modalidad: Delivery", "Les comparto mi ubicación por aquí. ¡Gracias!"];
-      return ["Hola, Los Pollos de Mario. Quiero hacer un pedido:", ""].concat(lines, ["", t], m).join("\n");
+        ? ["Entrega: recojo en tienda (Calle Alfonso Ugarte 220, Miraflores)"]
+        : ["Entrega: delivery", dir ? "Dirección: " + dir : "Dirección: les comparto mi ubicación por aquí"];
+      if (nom) m.push("A nombre de: " + nom);
+      m.push(mode === "recojo" ? "¿En cuánto tiempo estaría listo para recoger?" : "¿Me confirman el total y la hora de llegada?");
+      return ["Hola, Los Pollos de Mario. Quiero hacer este pedido:", ""].concat(lines, ["", t], m).join("\n");
+    }
+
+    function renderUpsell() {
+      if (!upsellBox || !upsellList) return;
+      var inCart = {};
+      cart.forEach(function (x) { inCart[x.id] = true; });
+      var picks = UPSELL.filter(function (id) { return !inCart[id] && $('[data-item][data-id="' + id + '"]'); }).slice(0, 4);
+      upsellBox.hidden = !cart.length || !picks.length;
+      upsellList.innerHTML = picks.map(function (id) {
+        var host = $('[data-item][data-id="' + id + '"]');
+        var p = host.getAttribute("data-price");
+        return '<button type="button" class="upsell-chip" data-upsell-id="' + escHTML(id) + '">' +
+          "<strong>+ " + escHTML(host.getAttribute("data-name")) + "</strong>" +
+          "<small>" + (p ? money(parseFloat(p)) : "Precio en el chat") + "</small></button>";
+      }).join("");
     }
 
     function itemFrom(el) {
@@ -394,14 +419,18 @@
         "</li>";
       }).join("");
       if (empty) empty.hidden = n > 0;
+      renderUpsell();
+      $$("[data-only-delivery]", sheet || document).forEach(function (el) { el.hidden = mode !== "delivery"; });
       if (totalEl) totalEl.textContent = money(total());
       if (noteEl) {
         noteEl.textContent = unpriced()
-          ? "Incluye productos por cotizar. El local confirma el total y el tiempo por WhatsApp."
-          : "El local confirma precios y tiempo de entrega por WhatsApp.";
+          ? "Lo que dice «por confirmar» te lo cotizamos en el mismo chat. Te confirmamos el total y la hora de entrega antes de preparar tu pedido."
+          : "Te confirmamos el total y la hora de entrega en el chat, antes de preparar tu pedido.";
+        /* Medios de pago: solo los que la página muestra para el local */
+        if (mode === "recojo") noteEl.textContent += " Al recoger pagas con tarjeta de crédito, débito o pago sin contacto (NFC).";
       }
       if (send) {
-        send.href = n > 0 ? waLink(message()) : waLink("Hola, Los Pollos de Mario. Quiero hacer un pedido.");
+        send.href = n > 0 ? waLink(message()) : waLink("Hola, Los Pollos de Mario. Quiero hacer un pedido.\n• Quiero: \n• Delivery o recojo: \n• Dirección (si es delivery): ");
         send.classList.toggle("is-disabled", n === 0);
       }
     }
@@ -451,6 +480,12 @@
         e.preventDefault();
         var it = itemFrom(addBtn);
         if (!it) return;
+        /* «Pedir ahora»: lo agrega (una vez) y abre el pedido para elegir delivery o recojo */
+        if (addBtn.hasAttribute("data-open")) {
+          if (!cart.some(function (x) { return x.id === it.id; })) add(it);
+          openSheet();
+          return;
+        }
         add(it);
         addBtn.classList.add("is-added");
         setTimeout(function () { addBtn.classList.remove("is-added"); }, 1100);
@@ -459,6 +494,12 @@
       var orderBtn = e.target.closest("[data-order-btn]");
       if (orderBtn && count() > 0) { e.preventDefault(); openSheet(); return; }
 
+      var up = e.target.closest("[data-upsell-id]");
+      if (up) {
+        var host = $('[data-item][data-id="' + up.getAttribute("data-upsell-id") + '"]');
+        if (host) { var hp = host.getAttribute("data-price"); add({ id: host.getAttribute("data-id"), name: host.getAttribute("data-name"), price: hp ? parseFloat(hp) : null }); }
+        return;
+      }
       if (e.target.closest("[data-sheet-close]")) { closeSheet(); return; }
       if (e.target === sheet) { closeSheet(); return; }   // clic en el fondo
       var line = e.target.closest("[data-line-id]");
@@ -476,6 +517,7 @@
       $$('input[name="modo"]', sheet).forEach(function (r) {
         r.addEventListener("change", function () { if (r.checked) { mode = r.value; render(); } });
       });
+      [dirEl, nameEl].forEach(function (el) { if (el) el.addEventListener("input", debounce(render, 250)); });
     }
     render();
   }
